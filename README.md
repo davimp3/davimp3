@@ -1,164 +1,71 @@
-## Olá, pessoal!
+# Hi everyone! I'm Davi 👋
 
-Eu sou o Davi, dev em constante evolução! Atualmente estou focado em aprender **linguagens** e **bda** (desenvolvimento web backend, sistemas de gerenciamento, análise de dados), estou sempre empenhado em criar soluções práticas e experiências legais através da programação.
+**Backend Developer | Data Analyst | Automation Enthusiast**
 
-<!---
-davimp3/davimp3 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-### Sobre mim 🤖
-- Estudante de programação.
--  Aprendendo linguagens e database pra construir projetos inovadores.
--  Meta: Desenvolver sistemas que façam a diferença com poucos cliques!
--  Contato:
-    📧 Email: [davi.nepomuceno@icloud.com](mailto:davi.nepomuceno@icloud.com) | 💼 LinkedIn: [Davi Nepomuceno](https://br.linkedin.com/in/davi-nepomuceno-30a8b9327)    
+Passionate about building scalable systems and turning data into actionable insights. Currently focused on mastering modern backend architectures and data intelligence to create high-impact global solutions.
 
-  
-    
+### 🌍 Ready for International Challenges (Poland focus)
+- 🚀 **Core Stack:** PHP (Laravel), Java, and Python.
+- ⚙️ **Modern Workflow:** Docker, Traefik, Hostinger and n8n (Automation).
+- 📊 **Data Driven:** Building dashboards and SQL analysis for business intelligence.
+- 💬 **Languages:** Portuguese (Native) | **English (Professional Working Proficiency)**
 
 ---
 
+### Olá, pessoal! Eu sou o Davi 🇧🇷
 
+Eu sou um dev em constante evolução! Atualmente focado em **desenvolvimento web backend, sistemas de gerenciamento e análise de dados**, sempre empenhado em criar soluções práticas e experiências legais através da programação.
 
-### Habilidades 🛠️
-- **Linguagens:**   
-    
-   <img   
-    align="left"
-    alt="Java"  
-    title="Java"  
-    width="35px"
-    style="padding-right:25px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+- 🤖 **Sobre mim:** Focado em projetos inovadores e sistemas de alta performance.
+- 🎯 **Meta:** Desenvolver sistemas que façam a diferença com poucos cliques!
 
-    <img
-    align="left"
-    alt="C++"
-    title="C++"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" />
-    
-    <img
-    align="left"
-    alt="HTML"
-    title="HTML"
-    width="35px"
-    style="padding-right:20px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-    
-    <img
-    align="left"
-    alt="CSS"
-    title="CSS"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-    
-    <img   
-    align="left"  
-    alt="JavaScript"  
-    title="JavaScript"  
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" /> 
-    
-    <img
-    align="left"
-    alt="Python"
-    title="Python"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-       
-    <br/>
-    <br/>
-    
- - **Banco de Dados:**
-    
-    <img
-    align="left"
-    alt="MySQL"
-    title="MySQL"
-    width="45px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
+---
 
-    <img
-    align="left"
-    alt="SQLServer"
-    title="SQLServer"
-    width="45px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" />
-    
-    <img
-    align="left"
-    alt="SQLServer"
-    title="SQLServer"
-    width="45px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />
-    
-    <br/>
-    <br/>
-    
-  - **Ferramentas:**
-    
-    <img
-    align="left"
-    alt="GitHub"
-    title="GitHub"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+### Contact & Connect / Contato 📧
+<p align="left">
+<a href="mailto:davi.nepomuceno@icloud.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=icloud&logoColor=white" target="_blank"></a>
+<a href="https://br.linkedin.com/in/davi-nepomuceno-30a8b9327" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+</p>
 
-    <img
-    align="left"
-    alt="VSCode"
-    title="VSCode"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
-    
-    <img
-    align="left"
-    alt="Eclipse"
-    title="Eclipse"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" />
-    
-    <img
-    align="left"
-    alt="Windows"
-    title="Windows"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
-    
-    <img
-    align="left"
-    alt="Linux"
-    title="Linux"
-    width="35px"
-    style="padding-right:20px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-    
-    <br/>
-    <br/>
-    
-    ---
-    
-### Estatísticas📈:
- 
-  <p>
-   <img 
-    align="center" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=davimp3&show_icons=true&theme=shadow_green&include_all_commits=true&locale=pt-br"
-    />
-  </p>
+---
 
-  
+### Skills / Habilidades 🛠️
+
+**Languages / Linguagens:**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="35" title="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="35" title="Laravel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="35" title="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="35" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width="35" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" width="35" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="35" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="35" title="CSS3" />
+</p>
+
+**Databases / Banco de Dados:**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="45" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" width="45" title="SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="45" title="Oracle" />
+</p>
+
+**Tools & Infrastructure / Ferramentas e Infra:**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="35" title="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/traefik/traefik-original.svg" width="35" title="Traefik" />
+  <img src="https://cdn.simpleicons.org/hostinger/673DE6" width="35" title="Hostinger" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="35" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="35" title="Linux" />
+  <img src="https://cdn.simpleicons.org/n8n/FF6D5A" width="35" title="n8n Automation" />
+  <img src="https://skillicons.dev/icons?i=powerbi" width="35" title="Power BI" />
+</p>
+
+---
+
+### Statistics / Estatísticas 📈
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=davimp3&show_icons=true&theme=shadow_green&include_all_commits=true&locale=en" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davimp3&layout=compact&theme=shadow_green&locale=en" />
+</p>
